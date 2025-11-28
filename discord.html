@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Discord Hosting - KodeHost</title>
+    <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+    <meta name="description" content="Powerful Discord bot hosting by KodeHost. High performance, DDoS protection, and 24/7 support.">
+    <meta name="robots" content="index, follow">
+
+    <link rel="stylesheet" type="text/css" href="assets/css/bootstrap.min.css">
+    <link href="https://cdn.jsdelivr.net/gh/hung1001/font-awesome-pro@0ac23ca/css/all.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" type="text/css" href="assets/css/owl.carousel.min.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/owl.theme.default.min.css">
+    <link href="assets/css/fonts.css" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="assets/css/custom.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/animations.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/theme.css">
+
+    <style>
+        .hero_section {
+            background: linear-gradient(135deg, rgba(88, 101, 242, 0.15) 0%, rgba(10, 12, 20, 0.9) 100%);
+            padding: 80px 0;
+            min-height: 400px;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero_section h1 {
+            font-size: 3.2rem;
+            color: #fff;
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero_section p {
+            font-size: 1.2rem;
+            color: rgba(255, 255, 255, 0.85);
+            margin-bottom: 2rem;
+        }
+
+        .features_grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2.5rem;
+            margin: 60px 0;
+        }
+
+        .feature_card {
+            background: linear-gradient(135deg, rgba(43, 140, 255, 0.12) 0%, rgba(10, 12, 20, 0.7) 100%);
+            border: 2px solid rgba(43, 140, 255, 0.2);
+            border-radius: 15px;
+            padding: 2.5rem;
+            transition: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+            position: relative;
+            overflow: hidden;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 32px rgba(43, 140, 255, 0.12), inset 0 1px 2px rgba(255, 255, 255, 0.1);
+        }
+
+        .feature_card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent 30%, rgba(255, 255, 255, 0.15) 50%, transparent 70%);
+            transform: rotate(45deg);
+            opacity: 0;
+            transition: all 0.5s ease;
+            pointer-events: none;
+        }
+
+        .feature_card::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            border-radius: 15px;
+            background: radial-gradient(circle at top right, rgba(43, 140, 255, 0.1) 0%, transparent 70%);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            pointer-events: none;
+        }
+
+        .feature_card:hover {
+            background: linear-gradient(135deg, rgba(43, 140, 255, 0.18) 0%, rgba(20, 30, 50, 0.85) 100%);
+            border-color: #2b8cff;
+            transform: translateY(-15px) scale(1.02);
+            box-shadow: 0 20px 50px rgba(43, 140, 255, 0.3), 
+                        0 0 30px rgba(43, 140, 255, 0.2),
+                        inset 0 1px 2px rgba(255, 255, 255, 0.15);
+        }
+
+        .feature_card:hover::before {
+            opacity: 1;
+            animation: shine 0.6s ease-in-out;
+        }
+
+        .feature_card:hover::after {
+            opacity: 1;
+        }
+
+        @keyframes shine {
+            0% {
+                left: -50%;
+            }
+            100% {
+                left: 150%;
+            }
+        }
+
+        .feature_card i {
+            font-size: 3rem;
+            background: linear-gradient(135deg, #2b8cff 0%, #5bb3ff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 1.5rem;
+            display: inline-block;
+            transition: all 0.4s ease;
+            text-shadow: 0 0 20px rgba(43, 140, 255, 0.3);
+        }
+
+        .feature_card:hover i {
+            transform: scale(1.15) rotate(5deg);
+            filter: drop-shadow(0 0 15px rgba(43, 140, 255, 0.4));
+        }
+
+        .feature_card h4 {
+            color: #fff;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            font-size: 1.25rem;
+            letter-spacing: 0.3px;
+        }
+
+        .feature_card p {
+            color: rgba(255, 255, 255, 0.85);
+            margin: 0;
+            line-height: 1.7;
+            font-weight: 500;
+        }
+
+        @media (max-width: 1200px) {
+            .features_grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 2rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .features_grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+        }
+
+        .pricing_section {
+            padding: 80px 0;
+            background: linear-gradient(180deg, rgba(10, 12, 20, 0.5) 0%, rgba(20, 25, 42, 0.8) 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .pricing_section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 20% 50%, rgba(43, 140, 255, 0.1) 0%, transparent 50%),
+                        radial-gradient(circle at 80% 80%, rgba(43, 140, 255, 0.08) 0%, transparent 50%);
+            pointer-events: none;
+        }
+
+        .pricing_section > div {
+            position: relative;
+            z-index: 1;
+        }
+
+        .pricing_card {
+            background: linear-gradient(135deg, rgba(43, 140, 255, 0.12) 0%, rgba(10, 12, 20, 0.8) 100%);
+            border: 2px solid rgba(43, 140, 255, 0.25);
+            border-radius: 15px;
+            padding: 2.5rem;
+            text-align: center;
+            transition: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+            position: relative;
+            animation: slideUp 0.6s ease-out;
+            overflow: hidden;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 32px rgba(43, 140, 255, 0.15), inset 0 1px 2px rgba(255, 255, 255, 0.1);
+        }
+
+        .pricing_card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent 30%, rgba(255, 255, 255, 0.15) 50%, transparent 70%);
+            transform: rotate(45deg);
+            opacity: 0;
+            transition: all 0.5s ease;
+            pointer-events: none;
+        }
+
+        .pricing_card::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            border-radius: 15px;
+            background: radial-gradient(circle at top right, rgba(43, 140, 255, 0.1) 0%, transparent 70%);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            pointer-events: none;
+        }
+
+        .pricing_card:hover::before {
+            opacity: 1;
+            animation: shine 0.6s ease-in-out;
+        }
+
+        .pricing_card:hover::after {
+            opacity: 1;
+        }
+
+        .pricing_card:hover {
+            transform: translateY(-18px) scale(1.02);
+            box-shadow: 0 25px 60px rgba(43, 140, 255, 0.35), 
+                        0 0 40px rgba(43, 140, 255, 0.25),
+                        inset 0 1px 2px rgba(255, 255, 255, 0.15);
+            border-color: #2b8cff;
+            background: linear-gradient(135deg, rgba(43, 140, 255, 0.18) 0%, rgba(20, 30, 50, 0.9) 100%);
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .pricing_card.featured {
+            border-color: #2b8cff;
+            background: linear-gradient(135deg, rgba(43, 140, 255, 0.18) 0%, rgba(10, 12, 20, 0.85) 100%);
+            transform: scale(1.08);
+            box-shadow: 0 15px 50px rgba(43, 140, 255, 0.3), inset 0 1px 2px rgba(255, 255, 255, 0.1);
+        }
+
+        .pricing_card.featured:hover {
+            transform: scale(1.08) translateY(-18px);
+            box-shadow: 0 30px 70px rgba(43, 140, 255, 0.4), 
+                        0 0 50px rgba(43, 140, 255, 0.3),
+                        inset 0 1px 2px rgba(255, 255, 255, 0.2);
+        }
+
+        .pricing_card h4 {
+            color: #fff;
+            font-size: 1.4rem;
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+            letter-spacing: 0.5px;
+            background: linear-gradient(135deg, #fff 0%, rgba(255, 255, 255, 0.9) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .price {
+            font-size: 2.8rem;
+            font-weight: 900;
+            background: linear-gradient(135deg, #2b8cff 0%, #5bb3ff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 0.5rem;
+            letter-spacing: -1px;
+            text-shadow: 0 4px 12px rgba(43, 140, 255, 0.25);
+        }
+
+        .price_period {
+            color: rgba(255, 255, 255, 0.75);
+            margin-bottom: 2rem;
+            font-size: 0.95rem;
+            font-weight: 500;
+            letter-spacing: 0.3px;
+        }
+
+        .features_list {
+            text-align: left;
+            margin: 2.5rem 0;
+            list-style: none;
+            padding: 0;
+        }
+
+        .features_list li {
+            color: rgba(255, 255, 255, 0.85);
+            margin-bottom: 1rem;
+            list-style: none;
+            padding-left: 1.8rem;
+            position: relative;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .features_list li:hover {
+            color: rgba(255, 255, 255, 1);
+            padding-left: 2rem;
+        }
+
+        .features_list li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #2b8cff;
+            font-weight: 900;
+            font-size: 1.1rem;
+            text-shadow: 0 0 8px rgba(43, 140, 255, 0.4);
+        }
+
+        .btn_pricing {
+            width: 100%;
+            padding: 13px 0;
+            background: linear-gradient(135deg, #2b8cff 0%, #1e6dd9 100%);
+            color: white;
+            border: 1px solid rgba(43, 140, 255, 0.4);
+            border-radius: 8px;
+            font-weight: 700;
+            cursor: pointer;
+            margin-top: 2rem;
+            transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(43, 140, 255, 0.25);
+            letter-spacing: 0.5px;
+            font-size: 0.95rem;
+        }
+
+        .btn_pricing::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent 30%, rgba(255, 255, 255, 0.2) 50%, transparent 70%);
+            transform: rotate(45deg);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+
+        .btn_pricing:hover {
+            transform: translateY(-4px) scale(1.02);
+            box-shadow: 0 15px 40px rgba(43, 140, 255, 0.4), 0 0 20px rgba(43, 140, 255, 0.2);
+            border-color: rgba(43, 140, 255, 0.7);
+            background: linear-gradient(135deg, #1e6dd9 0%, #2b8cff 100%);
+        }
+
+        .btn_pricing:hover::before {
+            opacity: 1;
+            animation: shineBtn 0.5s ease-in-out;
+        }
+
+        @keyframes shineBtn {
+            0% {
+                left: -50%;
+            }
+            100% {
+                left: 150%;
+            }
+        }
+
+        .btn_pricing:active {
+            transform: translateY(-2px) scale(0.98);
+        }
+
+        .specs_section {
+            padding: 80px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .spec_item {
+            background: linear-gradient(135deg, rgba(43, 140, 255, 0.12) 0%, rgba(10, 12, 20, 0.7) 100%);
+            border: 2px solid rgba(43, 140, 255, 0.2);
+            border-left: 4px solid #2b8cff;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 12px;
+            transition: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+            position: relative;
+            overflow: hidden;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 32px rgba(43, 140, 255, 0.12), inset 0 1px 2px rgba(255, 255, 255, 0.1);
+            animation: slideInUp 0.6s ease forwards;
+            opacity: 0;
+        }
+
+        .spec_item:nth-child(1) { animation-delay: 0.1s; }
+        .spec_item:nth-child(2) { animation-delay: 0.2s; }
+        .spec_item:nth-child(3) { animation-delay: 0.3s; }
+        .spec_item:nth-child(4) { animation-delay: 0.4s; }
+        .spec_item:nth-child(5) { animation-delay: 0.5s; }
+        .spec_item:nth-child(6) { animation-delay: 0.6s; }
+
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .spec_item::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent 30%, rgba(255, 255, 255, 0.15) 50%, transparent 70%);
+            transform: rotate(45deg);
+            opacity: 0;
+            transition: all 0.5s ease;
+            pointer-events: none;
+        }
+
+        .spec_item::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            border-radius: 12px;
+            background: radial-gradient(circle at top right, rgba(43, 140, 255, 0.1) 0%, transparent 70%);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            pointer-events: none;
+        }
+
+        .spec_item:hover {
+            background: linear-gradient(135deg, rgba(43, 140, 255, 0.18) 0%, rgba(20, 30, 50, 0.85) 100%);
+            border-color: #2b8cff;
+            border-left-color: #5bb3ff;
+            transform: translateX(10px) translateY(-5px);
+            box-shadow: 0 15px 45px rgba(43, 140, 255, 0.3), 
+                        0 0 30px rgba(43, 140, 255, 0.2),
+                        inset 0 1px 2px rgba(255, 255, 255, 0.15);
+        }
+
+        .spec_item:hover::before {
+            opacity: 1;
+            animation: shine 0.6s ease-in-out;
+        }
+
+        .spec_item:hover::after {
+            opacity: 1;
+        }
+
+        .spec_item h5 {
+            color: #2b8cff;
+            font-weight: 800;
+            margin-bottom: 0.8rem;
+            font-size: 1.15rem;
+            letter-spacing: 0.3px;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            transition: all 0.3s ease;
+        }
+
+        .spec_item:hover h5 {
+            color: #5bb3ff;
+        }
+
+        .spec_item h5 i {
+            transition: all 0.4s ease;
+            filter: drop-shadow(0 0 8px rgba(43, 140, 255, 0.3));
+        }
+
+        .spec_item:hover h5 i {
+            transform: scale(1.2) rotate(-10deg);
+            filter: drop-shadow(0 0 15px rgba(43, 140, 255, 0.5));
+        }
+
+        .spec_item p {
+            color: rgba(255, 255, 255, 0.85);
+            margin: 0;
+            line-height: 1.7;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .spec_item:hover p {
+            color: rgba(255, 255, 255, 0.95);
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar Container -->
+    <div id="navbar-container"></div>
+
+    <!-- Hero Section -->
+    <section class="hero_section">
+        <div class="container-fluid container-custom">
+            <div class="row align-items-center">
+                <div class="col-lg-7">
+                    <h1>High-Performance Discord Hosting</h1>
+                    <p>Host your Discord bot with blazing-fast performance, 99.99% uptime, DDoS protection, and 24/7 support from KodeHost</p>
+                    <button class="btn btn-primary" style="padding: 12px 30px; background: linear-gradient(135deg, #2b8cff 0%, #1e6dd9 100%); border: none; border-radius: 6px; font-weight: 600; cursor: pointer;" onclick="document.querySelector('.pricing_section').scrollIntoView({behavior: 'smooth'})">
+                        View Plans <i class="fal fa-arrow-right" style="margin-left: 0.5rem;"></i>
+                    </button>
+                </div>
+                <div class="col-lg-5" style="text-align: center;">
+                    <div style="font-size: 100px; animation: bounce 2s infinite;">
+                        <i class="fab fa-discord"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <style>
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+    </style>
+
+    <!-- Features Section -->
+    <section style="padding: 60px 0;">
+        <div class="container-fluid container-custom">
+            <h2 style="font-size: 2.5rem; color: #fff; font-weight: 700; text-align: center; margin-bottom: 3rem;">Powerful Features</h2>
+            
+            <div class="features_grid">
+                <div class="feature_card">
+                    <i class="fal fa-bolt"></i>
+                    <h4>Ultra-Fast Performance</h4>
+                    <p>Optimized servers ensure minimal latency and maximum bot responsiveness</p>
+                </div>
+                <div class="feature_card">
+                    <i class="fal fa-shield-alt"></i>
+                    <h4>DDoS Protection</h4>
+                    <p>Enterprise-grade DDoS protection keeps your bot online and secure 24/7</p>
+                </div>
+                <div class="feature_card">
+                    <i class="fal fa-box"></i>
+                    <h4>Full Control</h4>
+                    <p>Complete control over your bot environment with custom configurations</p>
+                </div>
+                <div class="feature_card">
+                    <i class="fal fa-backup"></i>
+                    <h4>Auto Backups</h4>
+                    <p>Automatic hourly backups protect your bot data and configurations</p>
+                </div>
+                <div class="feature_card">
+                    <i class="fal fa-chart-line"></i>
+                    <h4>Easy Scaling</h4>
+                    <p>Upgrade or downgrade your resources anytime to match your bot's needs</p>
+                </div>
+                <div class="feature_card">
+                    <i class="fal fa-headset"></i>
+                    <h4>Expert Support</h4>
+                    <p>24/7 dedicated support team ready to help with any technical issues</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing_section">
+        <div class="container-fluid container-custom">
+            <h2 style="font-size: 2.5rem; color: #fff; font-weight: 700; text-align: center; margin-bottom: 3rem;">Simple Pricing Plans</h2>
+            <p style="text-align: center; color: rgba(255, 255, 255, 0.8); margin-bottom: 3rem; font-size: 1.1rem;">Affordable Discord bot hosting with flexible options</p>
+            
+            <div class="row justify-content-center" style="row-gap: 2rem;">
+                <!-- 512MB Plan -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="pricing_card" style="animation-delay: 0.1s;">
+                        <div style="display: inline-block; background: rgba(43, 140, 255, 0.2); border-radius: 50%; padding: 15px; margin-bottom: 1rem;">
+                            <i class="fas fa-server" style="font-size: 2rem; color: #2b8cff;"></i>
+                        </div>
+                        <h4>💾 512MB Plan</h4>
+                        <div style="font-size: 2.2rem; font-weight: 700; color: #fff; margin: 1.5rem 0;">
+                            <span style="color: #2b8cff; font-size: 1.5rem;">Starting at</span><br>
+                            <span style="color: #2b8cff;">₹49</span><span style="color: rgba(255, 255, 255, 0.6); font-size: 1rem;">/month</span>
+                        </div>
+                        <ul class="features_list" style="margin: 2rem 0; min-height: 200px;">
+                            <li><strong>512MB RAM</strong> - Perfect for small bots</li>
+                            <li><strong>1 vCore</strong> - Smooth performance</li>
+                            <li><strong>5GB Storage</strong> - Logs & database</li>
+                            <li><strong>DDoS Protection</strong> - Always protected</li>
+                            <li><strong>24/7 Support</strong> - We're here to help</li>
+                            <li><strong>Auto Backups</strong> - Daily backups included</li>
+                        </ul>
+                        <button class="btn_pricing" onclick="window.location.href='https://discord.gg/txSQg7zNZG'" style="margin-top: auto;">
+                            Join Discord for Pricing <i class="fas fa-external-link-alt" style="margin-left: 0.5rem; font-size: 0.9rem;"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 1GB Plan -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="pricing_card" style="animation-delay: 0.2s;">
+                        <div style="position: absolute; top: -15px; left: 50%; transform: translateX(-50%); background: linear-gradient(135deg, #2b8cff 0%, #1e6dd9 100%); color: white; padding: 5px 20px; border-radius: 20px; font-weight: 700; font-size: 0.9rem;">
+                            MOST POPULAR
+                        </div>
+                        <div style="display: inline-block; background: rgba(43, 140, 255, 0.3); border-radius: 50%; padding: 15px; margin-bottom: 1rem;">
+                            <i class="fas fa-star" style="font-size: 2rem; color: #2b8cff;"></i>
+                        </div>
+                        <h4>⭐ 1GB Plan</h4>
+                        <div style="font-size: 2.2rem; font-weight: 700; color: #fff; margin: 1.5rem 0;">
+                            <span style="color: #2b8cff; font-size: 1.5rem;">Starting at</span><br>
+                            <span style="color: #2b8cff;">₹99</span><span style="color: rgba(255, 255, 255, 0.6); font-size: 1rem;">/month</span>
+                        </div>
+                        <ul class="features_list" style="margin: 2rem 0; min-height: 200px;">
+                            <li><strong>1GB RAM</strong> - Medium-sized bots</li>
+                            <li><strong>2 vCore</strong> - Fast processing</li>
+                            <li><strong>15GB Storage</strong> - Plenty of space</li>
+                            <li><strong>DDoS Protection</strong> - Enterprise-grade</li>
+                            <li><strong>Priority Support</strong> - Faster responses</li>
+                            <li><strong>Hourly Backups</strong> - Extra protection</li>
+                        </ul>
+                        <button class="btn_pricing" onclick="window.location.href='https://discord.gg/txSQg7zNZG'" style="margin-top: auto;">
+                            Join Discord for Pricing <i class="fas fa-external-link-alt" style="margin-left: 0.5rem; font-size: 0.9rem;"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 2GB Plan -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="pricing_card" style="animation-delay: 0.3s;">
+                        <div style="display: inline-block; background: rgba(43, 140, 255, 0.2); border-radius: 50%; padding: 15px; margin-bottom: 1rem;">
+                            <i class="fas fa-rocket" style="font-size: 2rem; color: #2b8cff;"></i>
+                        </div>
+                        <h4>🚀 2GB Plan</h4>
+                        <div style="font-size: 2.2rem; font-weight: 700; color: #fff; margin: 1.5rem 0;">
+                            <span style="color: #2b8cff; font-size: 1.5rem;">Starting at</span><br>
+                            <span style="color: #2b8cff;">₹199</span><span style="color: rgba(255, 255, 255, 0.6); font-size: 1rem;">/month</span>
+                        </div>
+                        <ul class="features_list" style="margin: 2rem 0; min-height: 200px;">
+                            <li><strong>2GB RAM</strong> - Large bots & clusters</li>
+                            <li><strong>4 vCore</strong> - Blazing fast</li>
+                            <li><strong>30GB Storage</strong> - Unlimited possibilities</li>
+                            <li><strong>Advanced DDoS</strong> - Maximum protection</li>
+                            <li><strong>VIP Support</strong> - 24/7 dedicated team</li>
+                            <li><strong>Real-time Backups</strong> - Instant recovery</li>
+                        </ul>
+                        <button class="btn_pricing" onclick="window.location.href='https://discord.gg/txSQg7zNZG'" style="margin-top: auto;">
+                            Join Discord for Pricing <i class="fas fa-external-link-alt" style="margin-left: 0.5rem; font-size: 0.9rem;"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTA Text -->
+            <div style="text-align: center; margin-top: 4rem;">
+                <p style="color: rgba(255, 255, 255, 0.8); font-size: 1.1rem; margin-bottom: 1rem;">
+                    💬 <strong>Need custom pricing or more info?</strong>
+                </p>
+                <p style="color: rgba(255, 255, 255, 0.7);">Join our Discord community to discuss your needs with our team and get instant pricing!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specifications Section -->
+    <section class="specs_section">
+        <div class="container-fluid container-custom">
+            <h2 style="font-size: 2.5rem; color: #fff; font-weight: 700; text-align: center; margin-bottom: 3rem;">Server Specifications</h2>
+            
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="spec_item">
+                        <h5><i class="fal fa-server"></i> Intel Xeon Processors</h5>
+                        <p>Latest generation Intel Xeon CPUs for maximum performance and reliability</p>
+                    </div>
+                    <div class="spec_item">
+                        <h5><i class="fal fa-hdd"></i> NVMe SSD Storage</h5>
+                        <p>Ultra-fast NVMe storage for instant data access and minimal latency</p>
+                    </div>
+                    <div class="spec_item">
+                        <h5><i class="fal fa-globe"></i> Global Locations</h5>
+                        <p>Choose from multiple data centers worldwide for optimal latency</p>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="spec_item">
+                        <h5><i class="fal fa-shield-alt"></i> DDoS Mitigation</h5>
+                        <p>Advanced filtering and protection against all types of DDoS attacks</p>
+                    </div>
+                    <div class="spec_item">
+                        <h5><i class="fal fa-sync-alt"></i> 99.99% Uptime SLA</h5>
+                        <p>Service level agreement guarantees maximum server availability</p>
+                    </div>
+                    <div class="spec_item">
+                        <h5><i class="fal fa-lock"></i> Automatic Security Updates</h5>
+                        <p>Regular security patches and updates to keep your bot secure</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section py-5">
+        <!-- Animated Background Blocks -->
+        <div class="cta_block block_one"></div>
+        <div class="cta_block block_two"></div>
+        <div class="cta_block block_three"></div>
+        
+        <!-- Background Animation -->
+        <div style="position: absolute; top: -50%; left: -50%; width: 200%; height: 200%; background: radial-gradient(circle, rgba(255,255,255,0.05) 1px, transparent 1px); background-size: 50px 50px; animation: moveBackground 20s linear infinite;"></div>
+
+        <style>
+            @keyframes moveBackground {
+                0% { transform: translate(0, 0); }
+                100% { transform: translate(50px, 50px); }
+            }
+        </style>
+
+        <div class="container-fluid container-custom" style="position: relative; z-index: 1;">
+            <div class="row d-flex justify-content-between align-items-center">
+                <!-- Content Section -->
+                <div class="col-md-7 d-flex align-items-center">
+                    <div class="cta_content">
+                        <h2 class="cta-heading">🚀 Host Your <span class="blue">Discord Bot</span> Today!</h2>
+                        <p class="cta-description">Keep your Discord bot running 24/7 with reliable, low-latency hosting. No more worrying about uptime - let KodeHost handle the infrastructure while you focus on building amazing features!</p>
+                        <a class="btn btn-primary cta-button" href="https://discord.gg/txSQg7zNZG" title="Get Started">
+                            <span class="cta-button-text">Join Discord Server</span>
+                            <i class="fab fa-discord"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Image Section -->
+                <div class="col-md-5 h-100 d-flex justify-content-center align-items-center">
+                    <div class="cta_img">
+                        <div style="font-size: 150px; animation: bounceImage 3s ease-in-out infinite; display: flex; align-items: center; justify-content: center;">
+                            <i class="fab fa-discord" style="color: #5865F2;"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <style>
+        /* CTA Section Component Styles */
+        .cta-section {
+            background: linear-gradient(135deg, rgba(43, 140, 255, 0.1) 0%, rgba(10, 12, 20, 0.9) 100%);
+            padding: 80px 0 !important;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta_block {
+            position: absolute;
+            opacity: 0.1;
+            z-index: 0;
+        }
+
+        .cta_block.block_one {
+            width: 300px;
+            height: 300px;
+            background: linear-gradient(135deg, #2b8cff, #1e6dd9);
+            border-radius: 50%;
+            top: -100px;
+            right: -100px;
+            filter: blur(60px);
+        }
+
+        .cta_block.block_two {
+            width: 200px;
+            height: 200px;
+            background: linear-gradient(135deg, #2b8cff, #0066ff);
+            border-radius: 50%;
+            bottom: -50px;
+            left: 10%;
+            filter: blur(50px);
+            animation: float 4s ease-in-out infinite;
+        }
+
+        .cta_block.block_three {
+            width: 250px;
+            height: 250px;
+            background: linear-gradient(135deg, #1e6dd9, #2b8cff);
+            border-radius: 50%;
+            top: 50%;
+            left: -50px;
+            filter: blur(55px);
+            animation: float 5s ease-in-out infinite reverse;
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0px) translateX(0px);
+            }
+            50% {
+                transform: translateY(30px) translateX(20px);
+            }
+        }
+
+        .cta_content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .cta-heading {
+            font-size: 2.5rem;
+            color: #fff;
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+            line-height: 1.3;
+            text-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .cta-heading .blue {
+            color: #2b8cff;
+            display: inline;
+        }
+
+        .cta-description {
+            font-size: 1.05rem;
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 2.5rem;
+            line-height: 1.8;
+            max-width: 500px;
+        }
+
+        .cta-button {
+            padding: 14px 35px !important;
+            background: linear-gradient(135deg, #2b8cff 0%, #1e6dd9 100%) !important;
+            color: white !important;
+            border: none !important;
+            border-radius: 8px !important;
+            font-weight: 700 !important;
+            font-size: 1rem !important;
+            cursor: pointer;
+            transition: all 0.3s ease !important;
+            box-shadow: 0 8px 25px rgba(43, 140, 255, 0.3) !important;
+            display: inline-flex !important;
+            align-items: center !important;
+            text-decoration: none !important;
+            gap: 0.5rem;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px) !important;
+            box-shadow: 0 12px 35px rgba(43, 140, 255, 0.5) !important;
+            background: linear-gradient(135deg, #1e6dd9 0%, #2b8cff 100%) !important;
+        }
+
+        .cta-button-text {
+            margin-right: 0.5rem;
+        }
+
+        .cta_img {
+            position: relative;
+            z-index: 2;
+            max-width: 400px;
+            width: 100%;
+        }
+
+        .cta-image {
+            max-width: 100%;
+            height: auto;
+            filter: drop-shadow(0 10px 30px rgba(43, 140, 255, 0.2));
+            animation: bounceImage 3s ease-in-out infinite;
+        }
+
+        @keyframes bounceImage {
+            0%, 100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .cta-section {
+                padding: 60px 0 !important;
+            }
+
+            .cta-heading {
+                font-size: 1.8rem;
+            }
+
+            .cta-description {
+                font-size: 0.95rem;
+            }
+
+            .cta-button {
+                width: 100% !important;
+                justify-content: center !important;
+            }
+
+            .cta_img {
+                margin-top: 2rem;
+            }
+
+            .cta_block {
+                display: none;
+            }
+        }
+    </style>
+
+    <!-- Footer Container -->
+    <div id="footer-container"></div>
+
+    <script src="assets/js/jquery.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/popper.min.js"></script>
+    <script src="assets/js/custom.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="assets/js/owl.carousel.min.js"></script>
+    <script src="assets/js/load-components.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact Us - KodeHost</title>
+    <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+    <meta name="description" content="Get in touch with KodeHost support team. We're here to help with any questions about our hosting services.">
+    <meta name="robots" content="index, follow">
+
+    <link rel="stylesheet" type="text/css" href="assets/css/bootstrap.min.css">
+    <link href="https://cdn.jsdelivr.net/gh/hung1001/font-awesome-pro@0ac23ca/css/all.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" type="text/css" href="assets/css/owl.carousel.min.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/owl.theme.default.min.css">
+    <link href="assets/css/fonts.css" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="assets/css/custom.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/animations.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/theme.css">
+
+    <style>
+        .hero_section {
+            background: linear-gradient(135deg, rgba(43, 140, 255, 0.1) 0%, rgba(10, 12, 20, 0.9) 100%);
+            padding: 80px 0;
+            min-height: 300px;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero_section h1 {
+            font-size: 3rem;
+            color: #fff;
+            font-weight: 800;
+            margin-bottom: 1rem;
+        }
+
+        .hero_section p {
+            font-size: 1.2rem;
+            color: rgba(255, 255, 255, 0.85);
+        }
+
+        .contact_container {
+            padding: 60px 0;
+        }
+
+        .contact_form_box {
+            background: rgba(43, 140, 255, 0.08);
+            border: 1px solid rgba(43, 140, 255, 0.2);
+            border-radius: 12px;
+            padding: 3rem;
+            margin-bottom: 2rem;
+        }
+
+        .contact_form_box h3 {
+            color: #fff;
+            font-weight: 700;
+            margin-bottom: 2rem;
+            font-size: 1.8rem;
+        }
+
+        .form_group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form_group label {
+            color: rgba(255, 255, 255, 0.9);
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        .form_group input,
+        .form_group textarea,
+        .form_group select {
+            width: 100%;
+            padding: 12px 15px;
+            background: rgba(10, 12, 20, 0.5);
+            border: 1px solid rgba(43, 140, 255, 0.3);
+            border-radius: 6px;
+            color: #fff;
+            font-family: inherit;
+            transition: all 0.3s ease;
+        }
+
+        .form_group input:focus,
+        .form_group textarea:focus,
+        .form_group select:focus {
+            outline: none;
+            background: rgba(10, 12, 20, 0.7);
+            border-color: #2b8cff;
+            box-shadow: 0 0 0 3px rgba(43, 140, 255, 0.1);
+        }
+
+        .form_group textarea {
+            resize: vertical;
+            min-height: 150px;
+        }
+
+        .btn_submit {
+            background: linear-gradient(135deg, #2b8cff 0%, #1e6dd9 100%);
+            color: white;
+            padding: 14px 40px;
+            border: none;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 1.05rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+        }
+
+        .btn_submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(43, 140, 255, 0.3);
+        }
+
+        .contact_info_box {
+            background: rgba(43, 140, 255, 0.08);
+            border: 1px solid rgba(43, 140, 255, 0.2);
+            border-radius: 12px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .contact_info_item {
+            display: flex;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .contact_info_item i {
+            font-size: 1.8rem;
+            color: #2b8cff;
+            width: 40px;
+            flex-shrink: 0;
+        }
+
+        .contact_info_item h5 {
+            color: #fff;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .contact_info_item p {
+            color: rgba(255, 255, 255, 0.8);
+            margin: 0;
+        }
+
+        .social_links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .social_links a {
+            width: 45px;
+            height: 45px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(43, 140, 255, 0.2);
+            border-radius: 50%;
+            color: #2b8cff;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+        .social_links a:hover {
+            background: #2b8cff;
+            color: white;
+            transform: translateY(-3px);
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar Container -->
+    <div id="navbar-container"></div>
+
+    <!-- Hero Section -->
+    <section class="hero_section">
+        <div class="container-fluid container-custom">
+            <div class="row">
+                <div class="col-lg-8">
+                    <h1>Get In Touch</h1>
+                    <p>Have questions about our hosting services? Our support team is ready to help you 24/7</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact_container">
+        <div class="container-fluid container-custom">
+            <div class="row">
+                <!-- Contact Form -->
+                <div class="col-lg-8">
+                    <div class="contact_form_box">
+                        <h3>Send Us a Message</h3>
+                        <form id="contactForm">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="form_group">
+                                        <label for="name">Full Name *</label>
+                                        <input type="text" id="name" name="name" required>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form_group">
+                                        <label for="email">Email Address *</label>
+                                        <input type="email" id="email" name="email" required>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form_group">
+                                <label for="subject">Subject *</label>
+                                <input type="text" id="subject" name="subject" required>
+                            </div>
+                            <div class="form_group">
+                                <label for="service">Service Type</label>
+                                <select id="service" name="service">
+                                    <option value="">Select a service...</option>
+                                    <option value="minecraft">Minecraft Hosting</option>
+                                    <option value="vps">VPS Hosting</option>
+                                    <option value="discord">Discord Bot Hosting</option>
+                                    <option value="gameserver">Game Server Hosting</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form_group">
+                                <label for="message">Message *</label>
+                                <textarea id="message" name="message" required></textarea>
+                            </div>
+                            <button type="submit" class="btn_submit">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-lg-4">
+                    <div class="contact_info_box">
+                        <h3 style="color: #fff; font-weight: 700; margin-bottom: 2rem;">Contact Information</h3>
+                        
+                        <div class="contact_info_item">
+                            <i class="fal fa-envelope"></i>
+                            <div>
+                                <h5>Email</h5>
+                                <p><a href="mailto:support@kodehost.com" style="color: rgba(255, 255, 255, 0.8); text-decoration: none;">support@kodehost.com</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact_info_item">
+                            <i class="fal fa-phone"></i>
+                            <div>
+                                <h5>Phone</h5>
+                                <p><a href="tel:+919876543210" style="color: rgba(255, 255, 255, 0.8); text-decoration: none;">+91 9876 543 210</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact_info_item">
+                            <i class="fal fa-map-marker-alt"></i>
+                            <div>
+                                <h5>Address</h5>
+                                <p>Tech Hub, Mumbai, India</p>
+                            </div>
+                        </div>
+
+                        <div class="contact_info_item">
+                            <i class="fal fa-clock"></i>
+                            <div>
+                                <h5>Support Hours</h5>
+                                <p>Available 24/7 for urgent issues</p>
+                            </div>
+                        </div>
+
+                        <div style="border-top: 1px solid rgba(43, 140, 255, 0.2); padding-top: 2rem; margin-top: 2rem;">
+                            <h5 style="color: #fff; margin-bottom: 1.5rem;">Follow Us</h5>
+                            <div class="social_links">
+                                <a href="https://discord.gg/txSQg7zNZG" target="_blank" title="Discord"><i class="fab fa-discord"></i></a>
+                                <a href="https://twitter.com/kodehost" target="_blank" title="Twitter"><i class="fab fa-twitter"></i></a>
+                                <a href="https://github.com/kodehost" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Container -->
+    <div id="footer-container"></div>
+
+    <script src="assets/js/jquery.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/popper.min.js"></script>
+    <script src="assets/js/custom.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="assets/js/owl.carousel.min.js"></script>
+    <script src="assets/js/load-components.js"></script>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            // Simple form handling - in production, this would send to a server
+            alert('Thank you for your message! We will get back to you soon.');
+            this.reset();
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,1824 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>KodeHost - Premium Game Server & VPS Hosting</title>
+    <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+    <!-- SEO -->
+    <meta name=”robots” content="index, follow">
+    <meta property="og:url" content="https://KodeHost.host/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="KodeHost">
+    <meta property="og:description" content="#1 Ranked Game Server And VPS Hosting Of India With Unbeatable Performance">
+    <meta property="og:image" content="https://vote.godspunky.in/img/GBNBanner.png">
+
+    <!-- Twitter Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta property="twitter:domain" content="KodeHost.host">
+    <meta property="twitter:url" content="https://KodeHost.host/">
+    <meta name="twitter:title" content="KodeHost">
+    <meta name="twitter:description" content="#1 Ranked Game Server And VPS Hosting Of India With Unbeatable Performance">
+    <meta name="twitter:image" content="https://vote.godspunky.in/img/GBNBanner.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="">
+    <link rel="icon" type="image/png" sizes="32x32" href="/">
+    <link rel="icon" type="image/png" sizes="16x16" href="">
+    <link rel="manifest" href="">
+    <link rel="mask-icon" href="" color="#000000">
+    <link rel="shortcut icon" href="">
+    <meta name="msapplication-TileColor" content="#000000">
+    <meta name="msapplication-config" content="">
+    <!-- End SEO -->
+    <link rel="stylesheet" type="text/css" href="assets/css/bootstrap.min.css">
+    <link href="https://cdn.jsdelivr.net/gh/hung1001/font-awesome-pro@0ac23ca/css/all.css" rel="stylesheet" type="text/css" />
+    <!-- OWL Slider v2.3.4 -->
+    <link rel="stylesheet" type="text/css" href="assets/css/owl.carousel.min.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/owl.theme.default.min.css">
+    <!-- Poppins -->
+    <link href="assets/css/fonts.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" type="text/css" href="assets/css/custom.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/animations.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/theme.css">
+
+    <style>
+        /* ===== GLOBAL STYLING ===== */
+        body {
+            background: linear-gradient(180deg, #0a0c14 0%, #0f1420 50%, #14192a 100%);
+            background-attachment: fixed;
+            color: rgba(255,255,255,0.85);
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* ===== NAVBAR STYLING ===== */
+        #navbar_top.navbar {
+            background: linear-gradient(180deg, rgba(10,12,20,0.98), rgba(10,12,20,0.92));
+            border-bottom: 1px solid rgba(43, 140, 255, 0.2);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            box-shadow: 0 8px 32px rgba(2,6,23,0.5);
+            padding: 0.75rem 0;
+        }
+        #navbar_top .navbar-brand img { max-height: 40px; }
+        #navbar_top .nav-link {
+            color: rgba(255,255,255,0.8) !important;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+            position: relative;
+            margin: 0 0.5rem;
+        }
+        #navbar_top .nav-link:hover {
+            color: #2b8cff !important;
+        }
+        #navbar_top .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, #2b8cff, #00d4ff);
+            transition: width 0.3s ease;
+        }
+        #navbar_top .nav-link:hover::after {
+            width: 100%;
+        }
+
+        /* CTA Button in Navbar */
+        .btn-cta-nav {
+            background: linear-gradient(135deg, #2b8cff, #0066ff);
+            color: #fff !important;
+            padding: 0.65rem 1.5rem;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: all 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+            display: inline-block;
+            text-decoration: none;
+            box-shadow: 0 4px 15px rgba(43, 140, 255, 0.3);
+            position: relative;
+            overflow: hidden;
+            border: none;
+        }
+        .btn-cta-nav:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(43, 140, 255, 0.5);
+            background: linear-gradient(135deg, #0066ff, #2b8cff);
+            color: #fff !important;
+        }
+        .btn-cta-nav::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: rgba(255,255,255,0.1);
+            transition: left 0.3s ease;
+        }
+        .btn-cta-nav:hover::before {
+            left: 100%;
+        }
+
+        /* Dropdown Menu */
+        #navbar_top .dropdown-menu {
+            background: rgba(6,8,14,0.98);
+            border: 1px solid rgba(255,255,255,0.08);
+            border-radius: 12px;
+            box-shadow: 0 12px 40px rgba(2,6,23,0.6);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+        #navbar_top .dropdown-item {
+            color: rgba(255,255,255,0.8);
+            transition: all 0.25s ease;
+        }
+        #navbar_top .dropdown-item:hover {
+            background: rgba(43, 140, 255, 0.15);
+            color: #2b8cff;
+            border-left: 3px solid #2b8cff;
+            padding-left: calc(1rem - 3px);
+        }
+
+        /* Mobile responsive */
+        @media (max-width: 991px) {
+            #navbar_top .navbar-brand img { max-height: 36px; }
+            #navbar_top .nav-link { margin: 0.5rem 0; }
+            .btn-cta-nav { width: 100% !important; text-align: center; }
+        }
+
+        /* ===== NEW FEATURES SECTION STYLING ===== */
+        .why-choose { 
+            background: rgba(255,255,255,0.01);
+            padding: 80px 0;
+        }
+
+        .feature-card-new {
+            background: linear-gradient(135deg, rgba(43, 140, 255, 0.08) 0%, rgba(43, 140, 255, 0.03) 100%);
+            border: 1.5px solid rgba(43, 140, 255, 0.25);
+            border-radius: 18px;
+            padding: 2.8rem 2rem;
+            text-align: center;
+            transition: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .feature-card-new::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent 30%, rgba(255, 255, 255, 0.1) 50%, transparent 70%);
+            transform: rotate(45deg);
+            opacity: 0;
+            transition: all 0.5s ease;
+            pointer-events: none;
+        }
+        
+        .feature-card-new:hover::before {
+            opacity: 1;
+            animation: shine 0.6s ease-in-out;
+        }
+
+        @keyframes shine {
+            0% { left: -50%; }
+            100% { left: 150%; }
+        }
+        
+        .feature-card-new:hover {
+            border-color: #2b8cff;
+            background: linear-gradient(135deg, rgba(43, 140, 255, 0.18) 0%, rgba(43, 140, 255, 0.08) 100%);
+            box-shadow: 0 30px 70px rgba(43, 140, 255, 0.3), inset 0 0 20px rgba(43, 140, 255, 0.05);
+            transform: translateY(-15px);
+        }
+        
+        .feature-icon {
+            font-size: 2.8rem;
+            color: #2b8cff;
+            margin-bottom: 1.5rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            background: rgba(43, 140, 255, 0.12);
+            transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+            border: 1px solid rgba(43, 140, 255, 0.3);
+        }
+        
+        .feature-card-new:hover .feature-icon {
+            transform: scale(1.2) rotate(12deg);
+            background: rgba(43, 140, 255, 0.25);
+            box-shadow: 0 15px 40px rgba(43, 140, 255, 0.4);
+            border-color: #2b8cff;
+        }
+        
+        .feature-card-new h3 {
+            color: #fff;
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            transition: color 0.3s ease;
+            letter-spacing: 0.3px;
+        }
+        
+        .feature-card-new:hover h3 {
+            color: #2b8cff;
+        }
+        
+        .feature-card-new p {
+            color: rgba(255,255,255,0.8);
+            font-size: 0.95rem;
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+        }
+        
+        .feature-dots {
+            display: flex;
+            justify-content: center;
+            gap: 0.5rem;
+            margin-top: 1.5rem;
+        }
+        
+        .feature-dots span {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: rgba(43, 140, 255, 0.3);
+            transition: all 0.3s ease;
+        }
+        
+        .feature-card-new:hover .feature-dots span {
+            background: #2b8cff;
+            box-shadow: 0 0 10px rgba(43, 140, 255, 0.6);
+        }
+        
+        .feature-card-new:hover .feature-dots span:nth-child(1) {
+            animation: dotBounce 0.6s ease-out;
+        }
+        
+        .feature-card-new:hover .feature-dots span:nth-child(2) {
+            animation: dotBounce 0.6s ease-out 0.1s;
+        }
+        
+        .feature-card-new:hover .feature-dots span:nth-child(3) {
+            animation: dotBounce 0.6s ease-out 0.2s;
+        }
+
+        @keyframes dotBounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-8px); }
+        }
+
+        /* Ensure only 3 cards per row */
+        .why-choose .col-lg-4 {
+            flex: 0 0 calc(33.333% - 1.5rem);
+        }
+
+        @media (max-width: 1200px) {
+            .why-choose .col-lg-4 {
+                flex: 0 0 calc(50% - 1rem);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .feature-card-new {
+                padding: 2rem 1.5rem;
+            }
+
+            .feature-icon {
+                width: 80px;
+                height: 80px;
+                font-size: 2.4rem;
+            }
+
+            .feature-card-new h3 {
+                font-size: 1.1rem;
+            }
+
+            .feature-card-new p {
+                font-size: 0.9rem;
+            }
+
+            .why-choose .col-lg-4 {
+                flex: 0 0 100%;
+            }
+        }
+        
+        .title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .title h4 {
+            font-size: 2.2rem;
+            color: #fff;
+            font-weight: 800;
+            margin-bottom: 1rem;
+        }
+
+        .title p {
+            font-size: 1.05rem;
+            color: rgba(255, 255, 255, 0.75);
+        }
+
+        /* Network Section Styling */
+        .network-section {
+            background: linear-gradient(135deg, rgba(10,12,20,0.7) 0%, rgba(20,25,35,0.5) 50%, rgba(10,12,20,0.7) 100%);
+            position: relative;
+            overflow: hidden;
+            min-height: 650px;
+            display: flex;
+            align-items: center;
+            padding: 80px 0;
+        }
+
+        .network-section::before {
+            content: '';
+            position: absolute;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(43, 140, 255, 0.15), transparent);
+            border-radius: 50%;
+            top: -150px;
+            left: -100px;
+            animation: float 10s ease-in-out infinite;
+            filter: blur(40px);
+        }
+
+        .network-section::after {
+            content: '';
+            position: absolute;
+            width: 350px;
+            height: 350px;
+            background: radial-gradient(circle, rgba(43, 140, 255, 0.12), transparent);
+            border-radius: 50%;
+            bottom: -100px;
+            right: -80px;
+            animation: float 12s ease-in-out infinite reverse;
+            filter: blur(40px);
+        }
+
+        .locations-grid {
+            position: relative;
+            z-index: 2;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .location-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 1.2rem;
+            padding: 2.5rem 2rem;
+            background: linear-gradient(135deg, rgba(43, 140, 255, 0.1) 0%, rgba(43, 140, 255, 0.02) 100%);
+            border: 2px solid rgba(43, 140, 255, 0.3);
+            border-radius: 16px;
+            transition: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .location-item::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent 30%, rgba(255, 255, 255, 0.08) 50%, transparent 70%);
+            transform: rotate(45deg);
+            opacity: 0;
+            transition: all 0.5s ease;
+            pointer-events: none;
+        }
+
+        .location-item:hover::before {
+            opacity: 1;
+            animation: shine 0.6s ease-in-out;
+        }
+
+        @keyframes shine {
+            0% {
+                left: -50%;
+            }
+            100% {
+                left: 150%;
+            }
+        }
+
+        .location-item:hover {
+            border-color: #2b8cff;
+            background: linear-gradient(135deg, rgba(43, 140, 255, 0.2) 0%, rgba(43, 140, 255, 0.08) 100%);
+            transform: translateY(-15px) scale(1.02);
+            box-shadow: 0 30px 60px rgba(43, 140, 255, 0.3), inset 0 0 20px rgba(43, 140, 255, 0.05);
+        }
+
+        .location-flag {
+            width: 92px;
+            height: 92px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            animation: pulse 2.5s ease-in-out infinite;
+            transition: transform 0.3s ease;
+        }
+
+        .location-flag img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 8px 22px rgba(0,0,0,0.35);
+            border: 1px solid rgba(255,255,255,0.06);
+        }
+
+        .location-item:hover .location-flag {
+            transform: scale(1.2) rotate(10deg);
+            animation: float 1.5s ease-in-out infinite;
+        }
+
+        .location-item:nth-child(1) {
+            animation: slideInUp 0.6s ease-out 0s;
+        }
+
+        .location-item:nth-child(2) {
+            animation: slideInUp 0.6s ease-out 0.1s;
+        }
+
+        .location-item:nth-child(3) {
+            animation: slideInUp 0.6s ease-out 0.2s;
+        }
+
+        /* Removed 4th item rules — section now uses 3 cards */
+
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .location-item:nth-child(2) .location-flag {
+            animation-delay: 0.3s;
+        }
+
+        .location-item:nth-child(3) .location-flag {
+            animation-delay: 0.6s;
+        }
+
+        /* Removed 4th item flag delay — section now uses 3 cards */
+
+        .location-info h5 {
+            color: #fff;
+            font-weight: 700;
+            margin-bottom: 0.75rem;
+            font-size: 1.2rem;
+            letter-spacing: 0.5px;
+        }
+
+        .location-info p {
+            color: rgba(255,255,255,0.75);
+            font-size: 0.95rem;
+            margin-bottom: 1rem;
+            line-height: 1.6;
+        }
+
+        .ping-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, rgba(43, 140, 255, 0.4), rgba(43, 140, 255, 0.15));
+            border: 1.5px solid rgba(43, 140, 255, 0.6);
+            color: #2b8cff;
+            padding: 0.6rem 1.3rem;
+            border-radius: 25px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .ping-badge::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            animation: shimmer 2s infinite;
+        }
+
+        @keyframes shimmer {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(100%); }
+        }
+
+        .location-item:hover .ping-badge {
+            background: linear-gradient(135deg, rgba(43, 140, 255, 0.5), rgba(43, 140, 255, 0.25));
+            box-shadow: 0 0 20px rgba(43, 140, 255, 0.4);
+            transform: scale(1.1);
+        }
+
+        .map-container {
+            position: relative;
+            z-index: 2;
+            perspective: 1200px;
+        }
+
+        .map-placeholder-new {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 4/3;
+            background: linear-gradient(135deg, rgba(43, 140, 255, 0.08), rgba(43, 140, 255, 0.02));
+            border: 1px solid rgba(43, 140, 255, 0.25);
+            border-radius: 16px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            backdrop-filter: blur(8px);
+        }
+
+        .map-circle {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            border: 2px solid rgba(43, 140, 255, 0.2);
+            border-radius: 50%;
+            animation: rotateMap 20s linear infinite;
+        }
+
+        .map-dot {
+            position: absolute;
+            width: 12px;
+            height: 12px;
+            background: #2b8cff;
+            border-radius: 50%;
+            box-shadow: 0 0 20px rgba(43, 140, 255, 0.8), inset 0 0 10px rgba(255,255,255,0.3);
+            animation: pulse-dot 2s ease-in-out infinite;
+        }
+
+        .map-dot.india {
+            top: 55%;
+            left: 65%;
+        }
+
+        .map-dot.us {
+            top: 40%;
+            left: 20%;
+            animation-delay: 0.3s;
+        }
+
+        .map-dot.eu {
+            top: 45%;
+            left: 50%;
+            animation-delay: 0.6s;
+        }
+
+        .map-svg {
+            position: absolute;
+            width: 80%;
+            height: 80%;
+            opacity: 0.3;
+        }
+
+        @keyframes rotateMap {
+            from {
+                transform: rotate(0deg) scale(1);
+            }
+            to {
+                transform: rotate(360deg) scale(1);
+            }
+        }
+
+        @keyframes pulse-dot {
+            0% {
+                transform: scale(1);
+                opacity: 1;
+            }
+            50% {
+                transform: scale(1.3);
+                opacity: 0.7;
+            }
+            100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(30px);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .network-section {
+                min-height: auto;
+                padding: 3rem 0;
+            }
+
+            .location-item {
+                margin-bottom: 1.5rem;
+                padding: 1rem;
+            }
+
+            .location-flag {
+                font-size: 2rem;
+                min-width: 50px;
+            }
+
+            .location-info h5 {
+                font-size: 1rem;
+            }
+
+            .map-placeholder-new {
+                min-height: 300px;
+                margin-top: 2rem;
+            }
+        }
+
+        /* Footer Modern Styling */
+        .footer-modern {
+            background: linear-gradient(135deg, rgba(10,12,20,0.99) 0%, rgba(15,18,35,0.98) 50%, rgba(10,12,20,0.99) 100%);
+            border-top: 2px solid rgba(43, 140, 255, 0.4);
+            position: relative;
+            overflow: hidden;
+            color: rgba(255,255,255,0.85);
+            padding: 2rem 0 0.5rem !important;
+        }
+
+        .footer-background {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            overflow: hidden;
+            z-index: 1;
+            opacity: 0.5;
+        }
+
+        .footer-glow {
+            position: absolute;
+            border-radius: 50%;
+            opacity: 0.05;
+            animation: footerGlowFloat 8s ease-in-out infinite;
+        }
+
+        .footer-glow-1 {
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, #2b8cff, transparent);
+            top: -100px;
+            left: -100px;
+        }
+
+        .footer-glow-2 {
+            width: 250px;
+            height: 250px;
+            background: radial-gradient(circle, #2b8cff, transparent);
+            bottom: -50px;
+            right: -50px;
+            animation-delay: 4s;
+        }
+
+        .z-1000 {
+            position: relative;
+            z-index: 1000;
+        }
+
+        .footer-column {
+            animation: slideInUp 0.5s ease-out forwards;
+            opacity: 0;
+        }
+
+        .footer-column-content {
+            transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        .footer-column:hover .footer-column-content {
+            transform: translateY(-2px);
+        }
+
+        .footer-title {
+            color: #fff;
+            font-size: 0.95rem;
+            font-weight: 700;
+            margin-bottom: 0.8rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding-bottom: 0.4rem;
+            border-bottom: 2px solid #2b8cff;
+            letter-spacing: 0.3px;
+        }
+
+        .footer-title i {
+            color: #2b8cff;
+            font-size: 1rem;
+            filter: drop-shadow(0 0 8px rgba(43, 140, 255, 0.4));
+        }
+
+        .footer-links {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .footer-links li {
+            margin-bottom: 0.5rem;
+            opacity: 0;
+            animation: slideInUp 0.5s ease-out forwards;
+        }
+
+        .footer-links li:nth-child(1) { animation-delay: 0.1s; }
+        .footer-links li:nth-child(2) { animation-delay: 0.15s; }
+        .footer-links li:nth-child(3) { animation-delay: 0.2s; }
+        .footer-links li:nth-child(4) { animation-delay: 0.25s; }
+
+        .footer-links a {
+            color: rgba(255,255,255,0.8);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+            position: relative;
+            padding: 0.2rem 0 0.2rem 0;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        .footer-links a i {
+            color: #2b8cff;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+            filter: drop-shadow(0 0 6px rgba(43, 140, 255, 0.3));
+        }
+
+        .footer-links a::before {
+            content: '';
+            position: absolute;
+            left: 1.5rem;
+            bottom: -2px;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, #2b8cff, #5bb3ff);
+            transition: width 0.3s ease;
+            box-shadow: 0 0 8px rgba(43, 140, 255, 0.5);
+        }
+
+        .footer-links a:hover {
+            color: #2b8cff;
+            padding-left: 0.3rem;
+        }
+
+        .footer-links a:hover i {
+            transform: scale(1.2) rotate(-10deg);
+            filter: drop-shadow(0 0 12px rgba(43, 140, 255, 0.6));
+        }
+
+        .footer-links a:hover::before {
+            width: calc(100% - 1.5rem);
+        }
+
+        .footer-brand-section {
+            text-align: center;
+        }
+
+        .footer-logo-container {
+            background: linear-gradient(135deg, rgba(43, 140, 255, 0.1) 0%, rgba(10, 12, 20, 0.5) 100%);
+            padding: 0.6rem;
+            border-radius: 10px;
+            border: 1.5px solid rgba(43, 140, 255, 0.4);
+            margin-bottom: 0.6rem;
+            transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+            display: inline-block;
+            box-shadow: 0 4px 15px rgba(43, 140, 255, 0.15), inset 0 1px 2px rgba(255, 255, 255, 0.05);
+        }
+
+        .footer-brand-section:hover .footer-logo-container {
+            border-color: #2b8cff;
+            background: linear-gradient(135deg, rgba(43, 140, 255, 0.15) 0%, rgba(20, 30, 50, 0.6) 100%);
+            box-shadow: 0 0 25px rgba(43, 140, 255, 0.35), inset 0 1px 2px rgba(255, 255, 255, 0.1);
+            transform: translateY(-3px);
+        }
+
+        .footer-logo {
+            max-height: 35px;
+            transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        .footer-brand-section:hover .footer-logo {
+            transform: scale(1.1);
+        }
+
+        .footer-tagline {
+            font-size: 0.8rem;
+            color: #2b8cff;
+            font-weight: 700;
+            margin-bottom: 0.6rem;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 0.7rem;
+        }
+
+        .social-link {
+            width: 36px;
+            height: 36px;
+            background: linear-gradient(135deg, rgba(43, 140, 255, 0.15) 0%, rgba(10, 12, 20, 0.5) 100%);
+            border: 1.5px solid rgba(43, 140, 255, 0.4);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #2b8cff;
+            text-decoration: none;
+            transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+            font-size: 0.9rem;
+            box-shadow: 0 4px 12px rgba(43, 140, 255, 0.15), inset 0 1px 2px rgba(255, 255, 255, 0.05);
+        }
+
+        .social-link:hover {
+            background: linear-gradient(135deg, #2b8cff, #1e6dd9);
+            border-color: #2b8cff;
+            color: #fff;
+            transform: translateY(-5px) scale(1.15);
+            box-shadow: 0 12px 30px rgba(43, 140, 255, 0.4), 0 0 20px rgba(43, 140, 255, 0.3), inset 0 1px 2px rgba(255, 255, 255, 0.1);
+        }
+
+        .footer-divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(43, 140, 255, 0.35), transparent);
+            margin: 1rem 0;
+            box-shadow: 0 0 10px rgba(43, 140, 255, 0.2);
+        }
+
+        .footer-bottom-animate {
+            opacity: 0;
+            animation: slideInUp 0.6s ease-out 0.4s forwards;
+        }
+
+        .footer-copyright {
+            color: rgba(255,255,255,0.85);
+            margin-bottom: 0.15rem;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .footer-copyright i {
+            color: #2b8cff;
+            margin-right: 0.3rem;
+        }
+
+        .footer-copyright strong {
+            color: #2b8cff;
+            font-weight: 700;
+        }
+
+        .footer-company-info {
+            color: rgba(255,255,255,0.7);
+            font-size: 0.75rem;
+            margin: 0;
+            font-weight: 500;
+            letter-spacing: 0.2px;
+        }
+
+        .footer-tagline-bottom {
+            color: rgba(255,255,255,0.8);
+            margin: 0;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .footer-highlight {
+            color: #2b8cff;
+            font-weight: 700;
+            letter-spacing: 0.3px;
+        }
+
+        .footer-particle {
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            background: rgba(43, 140, 255, 0.3);
+            border-radius: 50%;
+            bottom: 20px;
+            left: 50%;
+            animation: floatParticle 4s ease-in-out infinite;
+            display: none;
+        }
+
+        .footer-highlight {
+            color: #2b8cff;
+            font-weight: 600;
+            text-decoration: underline;
+            text-decoration-style: dotted;
+            text-underline-offset: 4px;
+        }
+
+        .footer-particle {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            background: rgba(43, 140, 255, 0.4);
+            border-radius: 50%;
+            bottom: 30px;
+            left: 50%;
+            animation: floatParticle 4s ease-in-out infinite;
+        }
+
+        /* ===== HERO BOX CAROUSEL STYLING ===== */
+        .hero_dots {
+            display: flex;
+            gap: 3rem;
+            justify-content: center;
+            margin-top: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .hero_dots a {
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+            flex: 0 0 auto;
+        }
+
+        .hero_box {
+            background: linear-gradient(135deg, rgba(43, 140, 255, 0.12) 0%, rgba(43, 140, 255, 0.04) 100%);
+            border: 1.5px solid rgba(43, 140, 255, 0.25);
+            border-radius: 16px;
+            padding: 1.8rem 1.6rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1rem;
+            transition: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+            position: relative;
+            overflow: hidden;
+            width: 240px;
+            height: 220px;
+            box-shadow: 0 6px 16px rgba(43, 140, 255, 0.12);
+        }
+
+        .hero_box::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent 30%, rgba(255, 255, 255, 0.08) 50%, transparent 70%);
+            transform: rotate(45deg);
+            opacity: 0;
+            transition: all 0.5s ease;
+            pointer-events: none;
+        }
+
+        .hero_dots a:hover .hero_box::before {
+            opacity: 1;
+            animation: shine 0.6s ease-in-out;
+        }
+
+        @keyframes shine {
+            0% { left: -50%; }
+            100% { left: 150%; }
+        }
+
+        .hero_box:hover {
+            border-color: #2b8cff;
+            background: linear-gradient(135deg, rgba(43, 140, 255, 0.2) 0%, rgba(43, 140, 255, 0.08) 100%);
+            transform: translateY(-12px) scale(1.06);
+            box-shadow: 0 18px 45px rgba(43, 140, 255, 0.25);
+        }
+
+        .pager__icons {
+            display: flex;
+            gap: 0.5rem;
+            position: relative;
+            width: 100%;
+            justify-content: center;
+        }
+
+        .pager__icons .icon {
+            display: none;
+        }
+
+        .pager__icons .icon_active {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            filter: drop-shadow(0 4px 10px rgba(43, 140, 255, 0.3));
+        }
+
+        .pager__icons img {
+            max-width: 65px;
+            max-height: 65px;
+            transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        .hero_dots a:hover .pager__icons img {
+            transform: scale(1.15) rotate(-6deg);
+            filter: drop-shadow(0 6px 14px rgba(43, 140, 255, 0.5));
+        }
+
+        .hero_box_content {
+            display: flex;
+            flex-direction: column;
+            gap: 0.6rem;
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            width: 100%;
+        }
+
+        .hero_box_content h5 {
+            color: #fff;
+            font-weight: 700;
+            font-size: 1rem;
+            margin: 0;
+            letter-spacing: 0.4px;
+            line-height: 1.3;
+        }
+
+        .hero_box_content p {
+            color: #2b8cff;
+            font-weight: 600;
+            margin: 0;
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.3rem;
+        }
+
+        .hero_box_content p span {
+            color: rgba(255, 255, 255, 0.65);
+            font-weight: 400;
+            font-size: 0.8rem;
+            display: inline;
+        }
+
+        /* Auto-sliding carousel animation */
+        .hero_dots {
+            animation: carouselSlide 9s ease-in-out infinite;
+        }
+
+        @keyframes carouselSlide {
+            0%, 33% {
+                filter: drop-shadow(0 0 0 transparent);
+            }
+            11%, 22% {
+                filter: drop-shadow(0 0 0 transparent);
+            }
+            25%, 58% {
+                filter: drop-shadow(0 0 0 transparent);
+            }
+            36%, 47% {
+                filter: drop-shadow(0 0 0 transparent);
+            }
+            50%, 83% {
+                filter: drop-shadow(0 0 0 transparent);
+            }
+            61%, 72% {
+                filter: drop-shadow(0 0 0 transparent);
+            }
+            75%, 100% {
+                filter: drop-shadow(0 0 0 transparent);
+            }
+        }
+
+        /* Highlight each box in sequence with card effect */
+        .hero_dots a:nth-child(1) .hero_box {
+            animation: highlightBoxCard 9s ease-in-out infinite;
+        }
+
+        .hero_dots a:nth-child(2) .hero_box {
+            animation: highlightBoxCard 9s ease-in-out infinite 3s;
+        }
+
+        .hero_dots a:nth-child(3) .hero_box {
+            animation: highlightBoxCard 9s ease-in-out infinite 6s;
+        }
+
+        @keyframes highlightBoxCard {
+            0%, 20% {
+                border-color: #2b8cff;
+                background: linear-gradient(135deg, rgba(43, 140, 255, 0.28) 0%, rgba(43, 140, 255, 0.12) 100%);
+                transform: translateY(-12px) scale(1.08);
+                box-shadow: 
+                    0 24px 60px rgba(43, 140, 255, 0.35),
+                    0 0 30px rgba(43, 140, 255, 0.25),
+                    inset 0 0 20px rgba(43, 140, 255, 0.08);
+            }
+            33%, 100% {
+                border-color: rgba(43, 140, 255, 0.25);
+                background: linear-gradient(135deg, rgba(43, 140, 255, 0.12) 0%, rgba(43, 140, 255, 0.04) 100%);
+                transform: translateY(0) scale(1);
+                box-shadow: 0 6px 16px rgba(43, 140, 255, 0.12);
+            }
+        }
+
+        @media (max-width: 1024px) {
+            .hero_dots {
+                gap: 2.5rem;
+            }
+
+            .hero_box {
+                width: 225px;
+                height: 205px;
+                padding: 1.6rem 1.4rem;
+            }
+
+            .pager__icons img {
+                max-width: 60px;
+                max-height: 60px;
+            }
+
+            .hero_box_content h5 {
+                font-size: 0.95rem;
+            }
+
+            .hero_box_content p {
+                font-size: 0.9rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero_dots {
+                gap: 1.8rem;
+                margin-top: 2.5rem;
+            }
+
+            .hero_box {
+                width: 200px;
+                height: 190px;
+                padding: 1.4rem 1.2rem;
+                gap: 0.8rem;
+            }
+
+            .pager__icons img {
+                max-width: 55px;
+                max-height: 55px;
+            }
+
+            .hero_box_content h5 {
+                font-size: 0.9rem;
+            }
+
+            .hero_box_content p {
+                font-size: 0.85rem;
+            }
+
+            .hero_box_content p span {
+                font-size: 0.75rem;
+            }
+        }
+
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes footerGlowFloat {
+            0%, 100% {
+                transform: translateY(0px) scale(1);
+            }
+            50% {
+                transform: translateY(20px) scale(1.1);
+            }
+        }
+
+        @keyframes floatParticle {
+            0% {
+                opacity: 0;
+                transform: translateY(0) translateX(0);
+            }
+            50% {
+                opacity: 1;
+            }
+            100% {
+                opacity: 0;
+                transform: translateY(-100px) translateX(20px);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .footer-brand-section {
+                margin-top: 2rem;
+                padding-top: 2rem;
+                border-top: 1px solid rgba(43, 140, 255, 0.2);
+            }
+
+            .footer-title {
+                font-size: 1rem;
+            }
+
+            .footer-tagline-bottom {
+                font-size: 0.85rem;
+            }
+
+            .footer-bottom-animate {
+                text-align: center;
+            }
+
+            .social-links {
+                margin-top: 1.5rem;
+            }
+        }
+    </style>
+
+    <!-- Sweet Alert -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-A3rJD856KowSb7dwlZdYEkO39Gagi7vIsF0jrRAoQmDKKtQBHUuLZ9AsSv4jD4Xa" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div id="navbar-container"></div>
+    <div class="loader-wrapper">
+        <div class="loader">
+        </div>
+        <div class="loader-section section-left"></div>
+        <div class="loader-section section-right"></div>
+    </div>
+
+    <!-- Hero Slider -->
+    <section class="hero_section">
+        <div class="container-fluid container-custom">
+            <div class="hero_main">
+                <ul class="hero_slider">
+                    <!-- Slide 1: Minecraft Hosting -->
+                    <li>
+                        <div class="row d-flex justify-content-between align-items-center">
+                            <div class="col-lg-6 d-flex align-items-center">
+                                <div class="hero_content">
+                                    <h2 class="mb-3">Minecraft Hosting</h2>
+                                    <p class="mb-5">Most cost-effective yet extremely powerful Minecraft server hosting. Instant setup, NVME SSD storage, and 24/7 support.</p>
+                                    <div class="hero_plans">
+                                        <div class="hero_plans_left">
+                                            <span class="starting_at">Servers start at</span>
+                                            <h3 class="mb-3">&dollar;0.9<span class="ms-2">per GB RAM</span></h3>
+                                            <a href="minecraft.html" class="btn btn-primary mt-3">Get Started <i class="fas fa-arrow-right ms-2"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-6">
+                                <div class="hero_content_image float-end">
+                                    <img class="img-fluid" src="assets/images/hero_slider/minecraft_hero.png" alt="Minecraft Hosting">
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                    <!-- Slide 2: VPS Hosting -->
+                    <li>
+                        <div class="row d-flex justify-content-between align-items-center">
+                            <div class="col-lg-6 d-flex align-items-center">
+                                <div class="hero_content">
+                                    <h2 class="mb-3">VPS Hosting</h2>
+                                    <p class="mb-5">High-performance VPS hosting with fast processors, global locations, and dedicated resources. Perfect for any project.</p>
+                                    <div class="hero_plans">
+                                        <div class="hero_plans_left">
+                                            <span class="starting_at">Servers start at</span>
+                                            <h3 class="mb-3">&dollar;5<span class="ms-2">per month</span></h3>
+                                            <a href="vps.html" class="btn btn-primary mt-3">Get Started <i class="fas fa-arrow-right ms-2"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-6">
+                                <div class="hero_content_image float-end">
+                                    <img class="img-fluid" src="assets/images/hero_slider/vps_hero.png" alt="VPS Hosting">
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                    <!-- Slide 3: Discord Bot Hosting -->
+                    <li>
+                        <div class="row d-flex justify-content-between align-items-center">
+                            <div class="col-lg-6 d-flex align-items-center">
+                                <div class="hero_content">
+                                    <h2 class="mb-3">Discord Bot Hosting</h2>
+                                    <p class="mb-5">Reliable, low-latency hosting for Discord bots. Keep your bots running 24/7 with our managed hosting platform.</p>
+                                    <div class="hero_plans">
+                                        <div class="hero_plans_left">
+                                            <span class="starting_at">Servers start at</span>
+                                            <h3 class="mb-3">&dollar;0.4<span class="ms-2">per month</span></h3>
+                                            <a href="contact.html" class="btn btn-primary mt-3">Get Started <i class="fas fa-arrow-right ms-2"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-6">
+                                <div class="hero_content_image float-end">
+                                    <img class="img-fluid" src="assets/images/hero_slider/discord_hero.png" alt="Discord Bot Hosting">
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+                <div class="hero_dots" id="bx-pager">
+                    <!-- Slide 1: Minecraft -->
+                    <a data-slide-index="0" href="#">
+                        <div class="hero_box">
+                            <div class="pager__icons">
+                                <span class="icon">
+                                    <img class="img-fluid" src="assets/images/hero_slider/minecraft_hero_dot.png" alt="Minecraft">
+                                </span>
+                                <span class="icon_active">
+                                    <img class="img-fluid" src="assets/images/hero_slider/minecraft_hero_dot.png" alt="Minecraft">
+                                </span>
+                            </div>
+                            <div class="hero_box_content">
+                                <h5>Minecraft Hosting</h5>
+                                <p class="w-100">&dollar;0.9<span> per GB</span></p>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Slide 2: VPS -->
+                    <a data-slide-index="1" href="#">
+                        <div class="hero_box">
+                            <div class="pager__icons">
+                                <span class="icon">
+                                    <img class="img-fluid" src="assets/images/hero_slider/vps_hero_dot.png" alt="VPS">
+                                </span>
+                                <span class="icon_active">
+                                    <img class="img-fluid" src="assets/images/hero_slider/vps_hero_dot.png" alt="VPS">
+                                </span>
+                            </div>
+                            <div class="hero_box_content">
+                                <h5>VPS Hosting</h5>
+                                <p class="w-100">&dollar;5<span> per month</span></p>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Slide 3: Discord Bot -->
+                    <a data-slide-index="2" href="#">
+                        <div class="hero_box">
+                            <div class="pager__icons">
+                                <span class="icon">
+                                    <img class="img-fluid" src="assets/images/hero_slider/discord_hero_dot.png" alt="Discord">
+                                </span>
+                                <span class="icon_active">
+                                    <img class="img-fluid" src="assets/images/hero_slider/discord_hero_dot.png" alt="Discord">
+                                </span>
+                            </div>
+                            <div class="hero_box_content">
+                                <h5>Discord Bot Hosting</h5>
+                                <p class="w-100">&dollar;0.4<span> per month</span></p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose KodeHost Section -->
+    <div class="why-choose py-5">
+        <div class="container-fluid container-custom">
+            <div class="title text-center mb-5">
+                <h4>Why Choose KodeHost?</h4>
+                <p>Industry-leading features that make us the #1 hosting choice</p>
+            </div>
+
+            <div class="row justify-content-center">
+                <!-- Feature 1: Fast Performance -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="feature-card-new">
+                        <div class="feature-icon">
+                            <i class="fas fa-tachometer-alt"></i>
+                        </div>
+                        <h3>Ultra-Fast Performance</h3>
+                        <p>NVME SSD storage, powerful processors, and optimized infrastructure for blazing-fast speeds.</p>
+                        <div class="feature-dots">
+                            <span></span><span></span><span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feature 2: 24/7 Support -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="feature-card-new">
+                        <div class="feature-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h3>24/7 Expert Support</h3>
+                        <p>Our dedicated support team is always ready to help. Fast response times, knowledgeable staff.</p>
+                        <div class="feature-dots">
+                            <span></span><span></span><span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feature 3: Global Network -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="feature-card-new">
+                        <div class="feature-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <h3>Global Low Latency</h3>
+                        <p>Multiple server locations worldwide. Choose the region closest to you for minimal latency.</p>
+                        <div class="feature-dots">
+                            <span></span><span></span><span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feature 4: DDoS Protection -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="feature-card-new">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>DDoS Protection</h3>
+                        <p>GB SHIELD protects your servers 24/7 from attacks. Keep your services online and secure.</p>
+                        <div class="feature-dots">
+                            <span></span><span></span><span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feature 5: Instant Deployment -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="feature-card-new">
+                        <div class="feature-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h3>Instant Deployment</h3>
+                        <p>Your server is set up in seconds after payment. No waiting, start immediately.</p>
+                        <div class="feature-dots">
+                            <span></span><span></span><span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feature 6: Highly Rated -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="feature-card-new">
+                        <div class="feature-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h3>Highly Trusted</h3>
+                        <p>Rated 4.7/5 stars. Trusted by thousands of customers worldwide for reliable hosting.</p>
+                        <div class="feature-dots">
+                            <span></span><span></span><span></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Minecraft Section -->
+    <section class="minecraft py-5" style="position:relative; background: linear-gradient(135deg, rgba(43,140,255,0.1) 0%, rgba(10,12,20,0.9) 100%), url('assets/images/minecraft_bg.webp') center center/cover no-repeat; overflow:hidden;">
+        <div class="minecraft_blocks" aria-hidden="true">
+            <div class="minecraft_block block_one"></div>
+            <div class="minecraft_block block_two"></div>
+            <div class="minecraft_block block_three"></div>
+        </div>
+        <div class="container-fluid container-custom">
+            <div class="row d-flex justify-content-between align-items-center">
+                <div class="col-md-7 d-flex align-items-center">
+                    <div class="minecraft_content" style="position:relative; z-index:2;">
+                        <h2>Create your Dream<span class="blue"> Minecraft server</span> today!</h2>
+                        <p>Anyone can create his own Minecraft server easily. Change server configuration, change server version (Vanilla, Snapshot, Modpacks, Paper, Forge, Mohist, Spigot, etc.), change server egg or install plugins or mods whenever you want with our Minecraft hosting. Your Minecraft server hosted by KodeHost has lots of TOP Notch exclusive features!</p>
+                        <a class="btn btn-primary mt-3" href="minecraft.html" title="Learn More">Order Now <i class="fas fa-arrow-right ms-2"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-5 h-100 d-flex justify-content-center">
+                    <div class="minecraft_img">
+                        <img src="assets/images/steve.png" alt="Steve Character" class="img-fluid">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Global Network Section -->
+    <div class="network-section py-5">
+        <div class="container-fluid container-custom">
+            <div class="title text-center mb-5">
+                <h4>Server Locations & Low Latency</h4>
+                <p>Choose from multiple locations worldwide for optimal performance and lowest ping</p>
+            </div>
+
+            <div class="row">
+                <!-- Locations List - Full Width -->
+                <div class="col-12">
+                    <div class="locations-grid">
+                        <div class="location-item">
+                            <div class="location-flag"><img src="assets/images/flags/in.svg" alt="India flag"></div>
+                            <div class="location-info">
+                                <h5>India (Delhi/Mumbai)</h5>
+                                <p>Ultra-low latency for Asian servers. Perfect for India-based audiences.</p>
+                                <span class="ping-badge">~5ms avg</span>
+                            </div>
+                        </div>
+
+                        <div class="location-item">
+                            <div class="location-flag"><img src="assets/images/flags/us.svg" alt="US flag"></div>
+                            <div class="location-info">
+                                <h5>United States (US East)</h5>
+                                <p>High-speed servers for North American and Western audience coverage.</p>
+                                <span class="ping-badge">~20ms avg</span>
+                            </div>
+                        </div>
+
+                        <div class="location-item">
+                            <div class="location-flag"><img src="assets/images/flags/global.svg" alt="Global coverage"></div>
+                            <div class="location-info">
+                                <h5>Global Coverage</h5>
+                                <p>More locations available. Contact us for custom location requirements.</p>
+                                <span class="ping-badge">24/7 Uptime</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+           
+    <!-- Review 
+	<div class="review py-5">
+		<div class="container-fluid container-custom">
+			<div class="title text-center mb-5">
+				<h4>TrustPilot Reviews</h4>
+				<p>You can post or see us customers reviews</p>
+			</div>
+			<div class="owl-carousel" id="reviews">
+    <div class="card">
+        <div class="card-body">
+        	<h3 class="d-flex">
+			    I like the GUI used by KodeHost for…
+        		<div class="reviews_star ms-2">
+                    <img src="assets/images/star.svg" alt="Star">
+                    <img src="assets/images/star.svg" alt="Star">
+                    <img src="assets/images/star.svg" alt="Star">
+                    <img src="assets/images/star.svg" alt="Star">
+                    <img src="assets/images/star.svg" alt="Star">
+                </div>
+        	</h3>
+            <p>I like the GUI used by KodeHost for console, Not talking about the performance all knows, its the most cheap and best in INDIA .(Given the Review as a long time customer over 2 years). The top 20 MC servers in INDIA, 90% of them uses this hosting, If you say why, think carefully , you already got the answer. Big Hosting but the Owner still Down to earth with his polite behaviour.</p>
+            <a href="https://www.trustpilot.com/reviews/64819ba9bbf4573e23c966e2"><i class="fas fa-user"></i> Nikesh</a>
+        </div>
+    </div>
+    <div class="card">
+    	<div class="card-body">
+        	<h3 class="d-flex">
+        		Outstanding & Best Hosting Company
+        		<div class="reviews_star ms-2">
+                    <img src="assets/images/star.svg" alt="Star">
+                    <img src="assets/images/star.svg" alt="Star">
+                    <img src="assets/images/star.svg" alt="Star">
+                    <img src="assets/images/star.svg" alt="Star">
+                    <img src="assets/images/star.svg" alt="Star">
+                </div>
+        	</h3>
+            <p>I recently had the pleasure of hosting my Minecraft server with GB Nodes. I am thrilled to give them a well-deserved 5-star rating for their exceptional service. From the moment I signed up, I was impressed by their user-friendly interface, which made setting up my server a breeze. The server performance was top-notch, with zero lag and incredible uptime...</p>
+            <a href="https://www.trustpilot.com/reviews/6481c8ba7221e6b025bee336"><i class="fas fa-user"></i> ARJAV Jain</a>
+        </div>
+    </div>
+    <div class="card">
+        <div class="card-body">
+        	<h3 class="d-flex">
+        		Best Game Hosting Services 
+        		<div class="reviews_star ms-2">
+                    <img src="assets/images/star.svg" alt="Star">
+                    <img src="assets/images/star.svg" alt="Star">
+                    <img src="assets/images/star.svg" alt="Star">
+                    <img src="assets/images/star.svg" alt="Star">
+                    <img src="assets/images/star.svg" alt="Star">
+                </div>
+        	</h3>
+            <p>Best Minecraft Hosting in India | Best Fivem Hosting in India | Best Indian Fivem Hosting | Indian Minecraft Hosting | Indian VPS Hosting |UAE VPS| Dedicated Middle East Servers | Best Germany Minecraft Hosting | Best Middle East Minecraft Hosting | Middle East Game Hosting | Middle East Fivem Hosting | Terraria Hosting | ARK Survival Hosting | Rust Hosting | Cheapest Rust Hosting .</p>
+            <a href=""><i class="fas fa-user"></i> Redux Oto</a>
+        </div>
+    </div>
+    <div class="card">
+        <div class="card-body">
+        	<h3 class="d-flex">
+        		All recommendations !!!
+        		<div class="reviews_star ms-2">
+                    <img src="assets/images/star.svg" alt="Star">
+                    <img src="assets/images/star.svg" alt="Star">
+                    <img src="assets/images/star.svg" alt="Star">
+                    <img src="assets/images/star.svg" alt="Star">
+                    <img src="assets/images/star.svg" alt="Star">
+                </div>
+        	</h3>
+            <p>Performance Game Hosting| Cheapest Game Hosting in Middle East | Middle East Game Hosting |Middle East Dedicated Servers|CHeapest Indian Dedicated Servers | DDOS protected Indian Servers South American Game Hosting | Cheapest Minecraft Hosting | Cheapest Indian Minecraft Hosting | Cheapest Minecraft Hosting Germany| DDOS protected Game Hosting | </p>
+            <a href=""><i class="fas fa-user"></i> Bryan Pyan</a>
+        </div>
+    </div>
+</div>            <div class="reviews_footer text-center">
+                 <div class="mt-4">
+                    <h3 class="mb-1">All reviews verified by</h3>
+                    <a href="https://www.trustpilot.com/">
+                        <img src="assets/images/trustpilot.svg" alt="TrustPilot Logo">
+                    </a>
+                </div>
+            </div>
+		</div>
+	</div> -->
+
+    <!-- Footer Container - Will be loaded via JavaScript -->
+    <div id="footer-container"></div>
+
+    <!-- This footer section is kept for reference but disabled -->
+    <footer class="footer-modern py-5" style="display: none;">
+        <div class="footer-background">
+            <div class="footer-glow footer-glow-1"></div>
+            <div class="footer-glow footer-glow-2"></div>
+        </div>
+
+        <div class="container-fluid container-custom position-relative z-1000">
+            <div class="row mb-5">
+                <!-- Services Column -->
+                <div class="col-lg-3 col-md-6 mb-4 mb-lg-0 footer-column" style="animation-delay: 0.1s;">
+                    <div class="footer-column-content">
+                        <h5 class="footer-title">
+                            <i class="fas fa-server"></i> Services
+                        </h5>
+                        <ul class="footer-links">
+                            <li><a href="minecraft.html"><span>🎮</span> Minecraft Hosting</a></li>
+                            <li><a href="vps.html"><span>💻</span> VPS Hosting</a></li>
+                            <li><a href="vps.html"><span>🤖</span> Discord Bot Hosting</a></li>
+                            <li><a href="vps.html"><span>⚡</span> Dedicated Servers</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Support Column -->
+                <div class="col-lg-3 col-md-6 mb-4 mb-lg-0 footer-column" style="animation-delay: 0.2s;">
+                    <div class="footer-column-content">
+                        <h5 class="footer-title">
+                            <i class="fas fa-headset"></i> Support
+                        </h5>
+                        <ul class="footer-links">
+                            <li><a href="contact.html"><span>📧</span> Contact Us</a></li>
+                            <li><a href="https://discord.gg/txSQg7zNZG" target="_blank"><span>💬</span> Discord Community</a></li>
+                            <li><a href="#"><span>📞</span> Help Center</a></li>
+                            <li><a href="#"><span>⚙️</span> System Status</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Company Column -->
+                <div class="col-lg-3 col-md-6 mb-4 mb-lg-0 footer-column" style="animation-delay: 0.3s;">
+                    <div class="footer-column-content">
+                        <h5 class="footer-title">
+                            <i class="fas fa-building"></i> Company
+                        </h5>
+                        <ul class="footer-links">
+                            <li><a href="about.html"><span>ℹ️</span> About Us</a></li>
+                            <li><a href="tos.html"><span>📋</span> Terms of Service</a></li>
+                            <li><a href="#"><span>🔒</span> Privacy Policy</a></li>
+                            <li><a href="#"><span>🤝</span> Partners</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Brand Column -->
+                <div class="col-lg-3 col-md-6 mb-4 mb-lg-0 footer-column" style="animation-delay: 0.4s;">
+                    <div class="footer-column-content footer-brand-section">
+                        <div class="footer-logo-container">
+                            <img class="img-fluid footer-logo" src="assets/images/gblugu.webp" alt="KodeHost Logo">
+                        </div>
+                        <p class="footer-tagline">Premium Hosting Solutions</p>
+                        <div class="social-links mt-3">
+                            <a href="https://discord.gg/txSQg7zNZG" class="social-link" title="Discord">
+                                <i class="fab fa-discord"></i>
+                            </a>
+                            <a href="#" class="social-link" title="Twitter">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="social-link" title="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Divider -->
+            <div class="footer-divider"></div>
+
+            <!-- Bottom Section -->
+            <div class="row align-items-center mt-4">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0 footer-bottom-animate">
+                    <p class="footer-copyright">
+                        <i class="fas fa-copyright"></i> 2025 <strong>KodeHost</strong> - All Rights Reserved
+                    </p>
+                    <p class="footer-company-info">
+                        KodeHost | Rights Reservered
+                    </p>
+                </div>
+                <div class="col-md-6 text-center text-md-end footer-bottom-animate">
+                    <p class="footer-tagline-bottom">
+                        <span class="footer-highlight">Lightning Fast • Ultra Reliable • Always Available</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Floating Particles -->
+        <div class="footer-particle"></div>
+        <div class="footer-particle" style="left: 20%; animation-delay: 0.5s;"></div>
+        <div class="footer-particle" style="left: 80%; animation-delay: 1s;"></div>
+
+        <!-- Floating Particles -->
+        <div class="footer-particle"></div>
+        <div class="footer-particle" style="left: 20%; animation-delay: 0.5s;"></div>
+        <div class="footer-particle" style="left: 80%; animation-delay: 1s;"></div>
+    </footer>
+
+    <!-- Footer Container -->
+    <div id="footer-container"></div>
+
+    <script src="assets/js/jquery.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-A3rJD856KowSb7dwlZdYEkO39Gagi7vIsF0jrRAoQmDKKtQBHUuLZ9AsSv4jD4Xa" crossorigin="anonymous"></script>
+    <script src="assets/js/main.js"></script>
+    <!-- Jquery v3.6.1 -->
+    <script src="assets/js/jquery.min.js"></script>
+    <!-- Bootstrap v5.2.1 -->
+    <script src="assets/js/popper.min.js"></script>
+
+    <script src="assets/js/custom.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
+    <!-- OWL Slider v2.3.4 -->
+    <script src="assets/js/owl.carousel.min.js"></script>
+    <!-- Custom JS -->
+    <script>
+        jQuery("#reviews").owlCarousel({
+            autoplay: !0,
+            rewind: !0,
+            margin: 20,
+            mouseDrag: !0,
+            nav: !1,
+            dots: !1,
+            lazyLoad: !0,
+            responsive: {
+                0: {
+                    items: 1
+                },
+                576: {
+                    items: 2
+                },
+                768: {
+                    items: 2
+                },
+                1024: {
+                    items: 2
+                },
+                1366: {
+                    items: 2
+                }
+            }
+        });
+    </script>
+    <!-- Load Navbar & Footer Components -->
+    <script src="assets/js/load-components.js"></script>
+
+</body>
+
+</html>
